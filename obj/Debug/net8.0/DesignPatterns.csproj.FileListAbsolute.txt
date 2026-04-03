@@ -1,0 +1,14 @@
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.AssemblyInfoInputs.cache
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.AssemblyInfo.cs
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.csproj.CoreCompileInputs.cache
+C:\root\repos\DesignPatterns\bin\Debug\net8.0\DesignPatterns.exe
+C:\root\repos\DesignPatterns\bin\Debug\net8.0\DesignPatterns.deps.json
+C:\root\repos\DesignPatterns\bin\Debug\net8.0\DesignPatterns.runtimeconfig.json
+C:\root\repos\DesignPatterns\bin\Debug\net8.0\DesignPatterns.dll
+C:\root\repos\DesignPatterns\bin\Debug\net8.0\DesignPatterns.pdb
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.dll
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\refint\DesignPatterns.dll
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.pdb
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\DesignPatterns.genruntimeconfig.cache
+C:\root\repos\DesignPatterns\obj\Debug\net8.0\ref\DesignPatterns.dll

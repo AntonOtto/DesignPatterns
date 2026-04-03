@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\root\\repos\\DesignPatterns\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\structural\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\structural\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\structural\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\structural\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\structural\\creators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\structural\\creators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\structural\\abstractcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\structural\\abstractcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\structural\\factorymethodstructuralexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\structural\\factorymethodstructuralexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\factorymethodpatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\factorymethodpatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\registry\\patternregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:registry\\patternregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\factorymethod\\realworld\\factorymethodrealworldexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\factorymethod\\realworld\\factorymethodrealworldexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\abstractfactorypatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\abstractfactorypatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\abstractfactorystructuralexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\abstractfactorystructuralexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\abstractfactoryrealworldexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\abstractfactoryrealworldexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\animalworld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\animalworld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\continents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\continents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\continentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\continentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\factories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\factories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\carnivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\carnivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\realworld\\herbivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\realworld\\herbivore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\abstractproducta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\abstractproducta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\abstractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\abstractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\common\\ipatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:common\\ipatternfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\common\\idesignpatternexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:common\\idesignpatternexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\common\\implementationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:common\\implementationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\common\\patterncategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:common\\patterncategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|c:\\root\\repos\\designpatterns\\creational\\abstractfactory\\structural\\abstractproductb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453A15F6-4381-45B4-892D-2CD73AAD5AFE}|DesignPatterns.csproj|solutionrelative:creational\\abstractfactory\\structural\\abstractproductb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FactoryMethodPatternFactory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\FactoryMethodPatternFactory.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\FactoryMethodPatternFactory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\FactoryMethodPatternFactory.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\FactoryMethodPatternFactory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:46:31.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FactoryMethodStructuralExample.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\FactoryMethodStructuralExample.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\Structural\\FactoryMethodStructuralExample.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\FactoryMethodStructuralExample.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\Structural\\FactoryMethodStructuralExample.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:39:22.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PatternRegistry.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Registry\\PatternRegistry.cs",
+              "RelativeDocumentMoniker": "Registry\\PatternRegistry.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Registry\\PatternRegistry.cs",
+              "RelativeToolTip": "Registry\\PatternRegistry.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:20:11.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Creators.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Creators.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\Structural\\Creators.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Creators.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\Structural\\Creators.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:17:20.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AbstractCreator.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\AbstractCreator.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\Structural\\AbstractCreator.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\AbstractCreator.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\Structural\\AbstractCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:16:16.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Product.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\Structural\\Product.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Product.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\Structural\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:14:26.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Products.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\Structural\\Products.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\Structural\\Products.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\Structural\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:14:45.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwBkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:32:02.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FactoryMethodRealWorldExample.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\RealWorld\\FactoryMethodRealWorldExample.cs",
+              "RelativeDocumentMoniker": "Creational\\FactoryMethod\\RealWorld\\FactoryMethodRealWorldExample.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\FactoryMethod\\RealWorld\\FactoryMethodRealWorldExample.cs",
+              "RelativeToolTip": "Creational\\FactoryMethod\\RealWorld\\FactoryMethodRealWorldExample.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:07:06.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AbstractFactoryPatternFactory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\AbstractFactoryPatternFactory.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\AbstractFactoryPatternFactory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\AbstractFactoryPatternFactory.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\AbstractFactoryPatternFactory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:12:34.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AbstractFactoryStructuralExample.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractFactoryStructuralExample.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\AbstractFactoryStructuralExample.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractFactoryStructuralExample.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\AbstractFactoryStructuralExample.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:15:24.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Carnivore.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Carnivore.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\Carnivore.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Carnivore.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\Carnivore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:27:49.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Herbivore.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Herbivore.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\Herbivore.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Herbivore.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\Herbivore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:28:06.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Continents.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Continents.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\Continents.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\Continents.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\Continents.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:33:37.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ContinentFactory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\ContinentFactory.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\ContinentFactory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\ContinentFactory.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\ContinentFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:26:41.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AbstractFactoryRealWorldExample.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\AbstractFactoryRealWorldExample.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\AbstractFactoryRealWorldExample.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\AbstractFactoryRealWorldExample.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\AbstractFactoryRealWorldExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:16:11.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AnimalWorld.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\AnimalWorld.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\RealWorld\\AnimalWorld.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\RealWorld\\AnimalWorld.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\RealWorld\\AnimalWorld.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:35:30.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AbstractProductA.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractProductA.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\AbstractProductA.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractProductA.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\AbstractProductA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:36:47.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Factories.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\Factories.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\Factories.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\Factories.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\Factories.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:41:37.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AbstractFactory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractFactory.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\AbstractFactory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractFactory.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\AbstractFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:35:16.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPatternFactory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Common\\IPatternFactory.cs",
+              "RelativeDocumentMoniker": "Common\\IPatternFactory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Common\\IPatternFactory.cs",
+              "RelativeToolTip": "Common\\IPatternFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:08:49.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ImplementationType.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Common\\ImplementationType.cs",
+              "RelativeDocumentMoniker": "Common\\ImplementationType.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Common\\ImplementationType.cs",
+              "RelativeToolTip": "Common\\ImplementationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:09:26.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IDesignPatternExample.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Common\\IDesignPatternExample.cs",
+              "RelativeDocumentMoniker": "Common\\IDesignPatternExample.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Common\\IDesignPatternExample.cs",
+              "RelativeToolTip": "Common\\IDesignPatternExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:09:13.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PatternCategory.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Common\\PatternCategory.cs",
+              "RelativeDocumentMoniker": "Common\\PatternCategory.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Common\\PatternCategory.cs",
+              "RelativeToolTip": "Common\\PatternCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:08:25.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\Products.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\Products.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\Products.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:39:42.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AbstractProductB.cs",
+              "DocumentMoniker": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractProductB.cs",
+              "RelativeDocumentMoniker": "Creational\\AbstractFactory\\Structural\\AbstractProductB.cs",
+              "ToolTip": "C:\\root\\repos\\DesignPatterns\\Creational\\AbstractFactory\\Structural\\AbstractProductB.cs",
+              "RelativeToolTip": "Creational\\AbstractFactory\\Structural\\AbstractProductB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:37:02.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
